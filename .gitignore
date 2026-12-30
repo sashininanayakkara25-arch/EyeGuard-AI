@@ -1,0 +1,10 @@
+_pycache_/
+*.py[cod]
+.venv/
+venv/
+env/
+webcam_dataset/
+balanced_dataset/
+eyeguard_data.csv
+eyeguard_data_old.csv
+*.log
